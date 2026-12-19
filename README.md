@@ -1,19 +1,34 @@
 # 강태욱
 
-<table>
-<tr>
-<td width="29%" align="center"><a href="https://github.com/ktw25079/AeroMotionReWing#readme"><img width="210" src="https://raw.githubusercontent.com/ktw25079/AeroMotionReWing/main/cad/isometric.png" alt="RC카 조립 모델"></a></td>
-<td><b><a href="https://github.com/ktw25079/AeroMotionReWing#readme">RC카 액티브 리어윙</a></b><br>차량 CAD 모델링과 실물 제작, RecurDyn 조인트 설정을 맡았습니다. 해석에서 윙이 한 바퀴 넘게 돌던 문제를 팀과 함께 해결하고, <b>실물 주행 중 윙의 각도 전환</b>을 확인했습니다.<br><a href="https://github.com/ktw25079/AeroMotionReWing/blob/main/presentation/Portfolio.pdf">2쪽 요약</a> · <a href="https://github.com/ktw25079/AeroMotionReWing/blob/main/cad/Assembly-review.pdf">조립도와 간섭 검토</a> · <a href="https://github.com/ktw25079/AeroMotionReWing/blob/main/prototype/wing-driving.mp4">실물 주행 영상</a></td>
-</tr>
-<tr>
-<td align="center"><a href="https://github.com/ktw25079/Intelligent_Robot_Practice#readme"><img width="210" src="https://raw.githubusercontent.com/ktw25079/Intelligent_Robot_Practice/main/week13_project/screenshots/run1209-a-grasp.jpg" alt="TurtleBot3가 물체를 잡는 모습"></a></td>
-<td><b><a href="https://github.com/ktw25079/Intelligent_Robot_Practice#readme">TurtleBot3 자율 운반</a></b><br>도착 신호를 지도상 위치와 대조하고, 그리퍼가 빈 채로 닫히면 다시 집도록 했습니다. 상자 위치를 바꿔 가며 실물 시험에서 제한 시간 170초 안에 <b>3회 연속 완주</b>했습니다.<br><a href="https://github.com/ktw25079/Intelligent_Robot_Practice/blob/main/week13_project/README.md#결과">시연과 실행 기록</a> · <a href="https://github.com/ktw25079/Intelligent_Robot_Practice/blob/main/week13_project/ire_final_project/ire_final_project/mission.py">미션 코드</a></td>
-</tr>
-<tr>
-<td align="center"><a href="https://github.com/ktw25079/System_Dynamics#readme"><img width="210" src="https://raw.githubusercontent.com/ktw25079/System_Dynamics/main/assets/ur3_poses.png" alt="관절각으로 복원한 UR3 조립 자세"></a></td>
-<td><b><a href="https://github.com/ktw25079/System_Dynamics#readme">UR3 조립 경로와 관절 토크</a></b><br>조립 자세 20개를 설계하고, 회전축과 출력 좌표계를 대조해 네 관절의 토크 계산을 바로잡았습니다. 어깨의 <b>정지 토크 49.19 N·m</b>를 부품별 무게와 무게중심으로 검산했습니다.<br><a href="https://github.com/ktw25079/System_Dynamics/blob/main/docs/Portfolio.pdf">2쪽 요약</a> · <a href="https://github.com/ktw25079/System_Dynamics/blob/main/docs/torque_review.md">토크 계산 근거</a></td>
-</tr>
-</table>
+<a href="https://github.com/ktw25079/AeroMotionReWing#readme"><img align="right" width="27%" src="https://raw.githubusercontent.com/ktw25079/AeroMotionReWing/main/cad/isometric.png" alt="직접 모델링한 RC카와 리어윙"></a>
+
+### [RC카 액티브 리어윙](https://github.com/ktw25079/AeroMotionReWing#readme)
+
+차량 CAD 모델링과 실물 제작, RecurDyn 조인트 설정을 맡았습니다. 팀과 함께 힌지 구속과 하중을 수정해 해석에서 윙이 한 바퀴 넘게 돌던 문제를 해결했습니다. **실물 주행 중에도 윙의 각도 전환을 확인했습니다.**
+
+[2쪽 요약](https://github.com/ktw25079/AeroMotionReWing/blob/main/presentation/Portfolio.pdf) · [조립도와 간섭 검토](https://github.com/ktw25079/AeroMotionReWing/blob/main/cad/Assembly-review.pdf) · [주행 영상](https://github.com/ktw25079/AeroMotionReWing/blob/main/prototype/wing-driving.mp4)
+
+---
+
+<a href="https://github.com/ktw25079/Intelligent_Robot_Practice#readme"><img align="right" width="27%" src="https://raw.githubusercontent.com/ktw25079/Intelligent_Robot_Practice/main/week13_project/screenshots/run1209-a-grasp.jpg" alt="TurtleBot3가 A 지점에서 물체를 잡는 모습"></a>
+
+### [TurtleBot3 자율 운반](https://github.com/ktw25079/Intelligent_Robot_Practice#readme)
+
+도착 신호를 지도 좌표와 대조하고, 그리퍼가 빈 채로 닫히면 다시 집도록 했습니다. 상자 위치를 바꾼 실물 시험에서 **3회 연속 완주**했습니다. 제한 시간은 170초, 운반 기록은 113.32~133.28초였습니다.
+
+[시연과 실행 기록](https://github.com/ktw25079/Intelligent_Robot_Practice/blob/main/week13_project/README.md#결과) · [미션 코드](https://github.com/ktw25079/Intelligent_Robot_Practice/blob/main/week13_project/ire_final_project/ire_final_project/mission.py)
+
+---
+
+<a href="https://github.com/ktw25079/System_Dynamics#readme"><img align="right" width="27%" src="https://raw.githubusercontent.com/ktw25079/System_Dynamics/main/assets/screw-lift.svg" alt="스크류를 170 mm 들어 올리기 전후의 UR3 자세"></a>
+
+### [UR3 조립 경로와 관절 토크](https://github.com/ktw25079/System_Dynamics#readme)
+
+조립 자세 20개를 설계하고 회전축과 출력 좌표계를 대조해 네 관절의 토크 계산을 바로잡았습니다. **어깨의 정지 토크 49.19 N·m**를 검산하고, 스크류를 들어 올리는 동안의 토크를 질점 모델로 추정해 해석값과 비교했습니다.
+
+[2쪽 요약](https://github.com/ktw25079/System_Dynamics/blob/main/docs/Portfolio.pdf) · [정지 토크 검산](https://github.com/ktw25079/System_Dynamics/blob/main/docs/torque_review.md#정지-토크를-손계산으로-대조) · [상승 구간 비교](https://github.com/ktw25079/System_Dynamics/blob/main/docs/torque_review.md#상승-구간의-토크를-질점-모델로-대조)
+
+<br clear="all">
 
 ## 공학 계산과 프로그래밍
 
