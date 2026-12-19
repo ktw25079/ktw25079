@@ -14,7 +14,7 @@
 
 ### [TurtleBot3 자율 운반](https://github.com/ktw25079/Intelligent_Robot_Practice#readme)
 
-도착 신호를 지도 좌표와 대조하고, 그리퍼가 빈 채로 닫히면 다시 집도록 했습니다. 상자 위치를 바꾼 실물 시험에서 **3회 연속 완주**했습니다. 제한 시간은 170초, 운반 기록은 113.32~133.28초였습니다.
+도착 신호를 지도 좌표와 대조하고, 그리퍼가 빈 채로 닫히면 다시 집도록 했습니다. 상자 위치를 바꿔 가며 실물 시험에서 **3회 연속 완주**했습니다. 세 번 모두 제한 시간 170초 안에 운반을 마쳤습니다.
 
 [시연과 실행 기록](https://github.com/ktw25079/Intelligent_Robot_Practice/blob/main/week13_project/README.md#결과) · [미션 코드](https://github.com/ktw25079/Intelligent_Robot_Practice/blob/main/week13_project/ire_final_project/ire_final_project/mission.py)<br clear="all">
 
@@ -22,9 +22,9 @@
 
 <a href="https://github.com/ktw25079/System_Dynamics#readme"><img align="right" width="27%" src="https://raw.githubusercontent.com/ktw25079/System_Dynamics/main/assets/screw-lift.svg" alt="스크류를 170 mm 들어 올리기 전후의 UR3 자세"></a>
 
-### [UR3 조립 경로와 관절 토크](https://github.com/ktw25079/System_Dynamics#readme)
+### [UR3 관절 토크 해석](https://github.com/ktw25079/System_Dynamics#readme)
 
-조립 자세 20개를 설계하고 회전축과 출력 좌표계를 대조해 네 관절의 토크 계산을 바로잡았습니다. **어깨의 정지 토크 49.19 N·m**를 검산하고, 스크류를 들어 올리는 동안의 토크를 질점 모델로 추정해 해석값과 비교했습니다.
+조립 자세 20개를 설계하고, 회전축과 출력 좌표계를 대조해 네 관절의 토크 계산을 바로잡았습니다. **어깨의 정지 토크 49.19 N·m**를 검산하고, 스크류 상승 구간의 해석값을 질점 모델과 비교했습니다.
 
 [2쪽 요약](https://github.com/ktw25079/System_Dynamics/blob/main/docs/Portfolio.pdf) · [정지 토크 검산](https://github.com/ktw25079/System_Dynamics/blob/main/docs/torque_review.md#정지-토크를-손계산으로-대조) · [상승 구간 비교](https://github.com/ktw25079/System_Dynamics/blob/main/docs/torque_review.md#상승-구간의-토크를-질점-모델로-대조)<br clear="all">
 
